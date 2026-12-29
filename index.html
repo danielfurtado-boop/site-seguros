@@ -492,9 +492,7 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
     fType.value=type||'';
     lb.classList.add('open');
     document.body.style.overflow='hidden';
-    if(!lb.querySelector('.lb').contains(document.activeElement)){
-      setTimeout(function(){ fType.focus(); },60);
-    }
+    setTimeout(function(){ fType.focus(); },60);
   }
   function closeForm(){
     lb.classList.remove('open');
