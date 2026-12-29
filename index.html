@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang='pt-BR'>
+<html lang="pt-BR">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carrera Seguros | Seguro auto com corretor de verdade</title>
-<meta name='description' content='Cotação de seguro auto comparando várias seguradoras, com um corretor acompanhando do primeiro contato à apólice. 26 anos de mercado.'>
-<meta property='og:title' content='Carrera Seguros | Seguro auto com corretor de verdade'>
-<meta property='og:description' content='A gente pesquisa em várias seguradoras e mostra as opções lado a lado. Cotar é grátis.'>
-<link rel='icon' href='assets/LOGO-CARRERA-SEGUROS-Original.png'>
+<meta name="description" content="Cotação de seguro auto comparando várias seguradoras, com um corretor acompanhando do primeiro contato à apólice. 26 anos de mercado.">
+<meta property="og:title" content="Carrera Seguros | Seguro auto com corretor de verdade">
+<meta property="og:description" content="A gente pesquisa em várias seguradoras e mostra as opções lado a lado. Cotar é grátis.">
+<link rel="icon" href="assets/LOGO-CARRERA-SEGUROS-Original.png">
 <style>
 :root{--brand:#0F8FC9;--brand-d:#0A6E9E;--brand-l:#E4F3FB;--glow:#7FD3F5;--ink:#0E1B2C;--ink2:#33445C;--mut:#6B7A90;--line:#E3E8EF;--alt:#F5F7FA;--r:16px}
 *{box-sizing:border-box}
@@ -17,7 +17,7 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.sec{padding:80px 0}
+.sec{padding:80px 0;position:relative}
 .sec.alt{background:var(--alt)}
 .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--brand-d);background:var(--brand-l);padding:6px 12px;border-radius:999px}
 .eyebrow.dark{color:var(--glow);background:rgba(127,211,245,.14)}
@@ -33,7 +33,7 @@ img{display:block;max-width:100%}
 .btn-l:hover{background:var(--brand-l)}
 :focus-visible{outline:3px solid var(--glow);outline-offset:2px}
 /* header */
-.hdr{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .hdr-in{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo img{height:42px;width:auto}
 .nav{display:flex;gap:4px;align-items:center}
@@ -44,7 +44,7 @@ img{display:block;max-width:100%}
 @media(max-width:960px){.nav{display:none}.nav.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:12px 24px 18px;border-bottom:1px solid var(--line)}.menu-btn{display:block}}
 @media(max-width:600px){.hdr-r .btn{display:none}}
 /* hero */
-.hero{background:linear-gradient(135deg,#0E1B2C 0%,#0E2A42 60%,#0A4D70 100%);color:#fff;padding:124px 0 84px}
+.hero{position:relative;background:linear-gradient(135deg,#0E1B2C 0%,#0E2A42 60%,#0A4D70 100%);color:#fff;padding:124px 0 84px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
 .hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.02em;margin-top:18px}
 .hero h1 span{color:var(--glow);display:block}
@@ -61,7 +61,7 @@ img{display:block;max-width:100%}
 .stats small{color:rgba(255,255,255,.78);font-size:12.5px}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero{padding:104px 0 64px}}
 /* trust */
-.trust{background:var(--alt);border-bottom:1px solid var(--line);padding:26px 0}
+.trust{position:relative;background:var(--alt);border-bottom:1px solid var(--line);padding:26px 0}
 .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .ti b{display:block;font-size:17px}
 .ti span{font-size:13.5px;color:var(--mut)}
@@ -77,7 +77,7 @@ img{display:block;max-width:100%}
 .card-b{padding:24px;display:flex;flex-direction:column;flex:1;gap:10px}
 .card h3{font-size:20px}
 .card p{margin:0;color:var(--ink2);font-size:15px}
-.link{align-self:flex-start;margin-top:auto;padding-top:6px;color:var(--brand-d);font-weight:600;background:none;border:0;padding-left:0;padding-right:0;padding-bottom:0;font-size:15px;cursor:pointer;font-family:inherit}
+.link{align-self:flex-start;margin-top:auto;padding:6px 0 0;color:var(--brand-d);font-weight:600;background:none;border:0;font-size:15px;cursor:pointer;font-family:inherit}
 .link:hover{text-decoration:underline}
 @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
 /* groups */
@@ -128,7 +128,7 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
 .cta p{color:rgba(255,255,255,.9);max-width:560px;margin:14px auto 26px}
 .cta small{display:block;margin-top:16px;color:rgba(255,255,255,.75);font-size:13px}
 /* footer */
-.foot{background:#0A2A40;color:rgba(255,255,255,.82);padding:56px 0 26px;font-size:14px}
+.foot{background:#0A2A40;color:rgba(255,255,255,.82);padding:56px 0 90px;font-size:14px}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
 .foot h4{color:#fff;font-size:14px;margin:0 0 12px}
 .foot ul{list-style:none;margin:0;padding:0}
@@ -139,7 +139,7 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
 @media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.fgrid{grid-template-columns:1fr}}
 /* lightbox */
-.lb{position:fixed;inset:0;background:rgba(10,18,30,.62);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.lb{position:fixed;inset:0;background:rgba(10,18,30,.62);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:200}
 .lb.open{display:flex}
 .lb-card{background:#fff;border-radius:var(--r);width:100%;max-width:540px;max-height:calc(100vh - 40px);overflow:auto;padding:32px;position:relative}
 .lb-close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:999px;border:0;background:var(--alt);cursor:pointer;font-size:17px;line-height:1}
@@ -157,47 +157,121 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
 .done p{color:var(--ink2);font-size:15px;margin:0 0 20px}
 .note{font-size:12px;color:var(--mut);margin-top:14px;text-align:center}
 @media(max-width:560px){.row2{grid-template-columns:1fr}.lb-card{padding:26px 22px}}
+/* modo protótipo: pinos de defesa */
+.mw{position:absolute;top:16px;right:24px;z-index:40}
+.hero .mw{top:96px}
+.trust .mw{top:-17px}
+.mbtn{width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:var(--brand);color:#fff;font:800 12px inherit;font-family:inherit;cursor:pointer;box-shadow:0 6px 18px rgba(14,27,44,.32);display:grid;place-items:center;transition:transform .15s}
+.mbtn:hover{transform:scale(1.08)}
+.mw.open .mbtn{background:var(--brand-d)}
+.dtip{position:absolute;top:44px;right:0;width:340px;max-width:min(340px,86vw);background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:14px 16px;box-shadow:0 18px 44px rgba(14,27,44,.24);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s;z-index:50;text-align:left}
+.mw.open .dtip{opacity:1;visibility:visible}
+.dtip b{display:block;color:var(--brand-d);font-size:14px;margin-bottom:6px}
+.dtip p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.5}
+body.defs-off .mw{display:none}
+@media(max-width:700px){.mw,.trust .mw,.hero .mw{right:8px}.mbtn{width:30px;height:30px;font-size:11px}}
+/* painel de defesas */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:#fff;z-index:300;box-shadow:-20px 0 60px rgba(0,0,0,.25);transform:translateX(102%);transition:transform .25s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.drawer-head h2{font-size:18px}
+.drawer-x{border:0;background:var(--alt);width:32px;height:32px;border-radius:999px;cursor:pointer;font-size:16px;line-height:1}
+.drawer-body{overflow:auto;padding:6px 20px 28px}
+.ditem{padding:14px 0;border-bottom:1px solid var(--line)}
+.ditem:last-child{border-bottom:0}
+.ditem .num{display:inline-block;background:var(--brand-l);color:var(--brand-d);font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;margin-right:8px;vertical-align:middle}
+.ditem .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--mut);vertical-align:middle}
+.ditem p{margin:8px 0 0;font-size:13.5px;color:var(--ink2)}
+.ditem p b{color:var(--brand-d)}
+/* barra flutuante do protótipo */
+.dock{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:150;background:rgba(14,27,44,.92);backdrop-filter:blur(12px);border-radius:999px;padding:8px 10px 8px 20px;display:flex;align-items:center;gap:12px;color:#fff;font-size:13px;box-shadow:0 14px 34px rgba(0,0,0,.3);max-width:calc(100vw - 16px)}
+.dock .lbl{font-weight:700;white-space:nowrap}
+.dock .hint{color:rgba(255,255,255,.7);font-size:12px;white-space:nowrap}
+.dock-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:6px 12px;font:600 12.5px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.dock-btn:hover{background:rgba(255,255,255,.22)}
+.switch{width:42px;height:22px;border-radius:999px;background:#4A5B73;border:0;cursor:pointer;padding:0;position:relative;flex-shrink:0;transition:background .2s}
+.switch::after{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch[aria-checked="true"]{background:var(--glow)}
+.switch[aria-checked="true"]::after{transform:translateX(20px)}
+@media(max-width:760px){.dock{flex-wrap:wrap;border-radius:18px;justify-content:center;padding:10px 12px;font-size:12px}.dock .hint{display:none}}
+/* diagnóstico */
+#view-diag{display:none}
+#view-diag.active{display:block}
+body.diag-on .hdr{display:none}
+body.diag-on .dock .lbl-defs, body.diag-on .dock .switch, body.diag-on .dock .hint, body.diag-on #dockDefs{display:none}
+.dx-head{background:linear-gradient(180deg,var(--brand-l),#fff);padding:72px 0 52px}
+.dx-head h1{font-size:clamp(30px,4.2vw,44px);margin-top:16px;letter-spacing:-.02em}
+.dx-head p{color:var(--ink2);max-width:700px;font-size:17px;margin:16px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.kpi b{display:block;font-size:40px;font-weight:800;color:var(--brand-d);line-height:1}
+.kpi span{font-size:14px;color:var(--ink2)}
+.kpi small{display:block;font-size:12px;color:var(--mut);margin-top:6px}
+.kpi.crit b{color:#B42318}
+.kpi.ok b{color:#1E8E5A}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fx .card{display:block;padding:0;border:1px solid var(--line);border-radius:16px;background:#fff}
+.fx .card > div{padding:24px}
+.fx h3{margin:0 0 10px;font-size:19px}
+.fx p{margin:0;color:var(--ink2);font-size:15px}
+.tagline{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.t-crit{background:#FDE8E6;color:#8A1F17}
+.t-warn{background:#FEF3D6;color:#7A4B00}
+.t-ok{background:#DDF3E8;color:#14653F}
+@media(max-width:800px){.fx{grid-template-columns:1fr}}
+.closing{background:var(--ink);border-radius:16px;padding:40px;color:#fff;margin-top:36px}
+.closing h3{font-size:22px;margin-bottom:16px}
+.closing ul{margin:0 0 26px;padding:0;list-style:none}
+.closing li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.88);font-size:16px}
+.closing li:last-child{border-bottom:0}
 </style>
 </head>
 <body>
 
-<header class='hdr'>
-  <div class='wrap hdr-in'>
-    <a class='logo' href='#topo' aria-label='Carrera Seguros, início'>
-      <img src='assets/LOGO-CARRERA-SEGUROS-Original.png' alt='Carrera Seguros'>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#topo" aria-label="Carrera Seguros, início">
+      <img src="assets/LOGO-CARRERA-SEGUROS-Original.png" alt="Carrera Seguros">
     </a>
-    <nav class='nav' id='nav' aria-label='Principal'>
-      <a href='#seguro-auto'>Seguro auto</a>
-      <a href='#outros'>Outros seguros</a>
-      <a href='#como'>Como funciona</a>
-      <a href='#grupo'>Grupo Carrera</a>
-      <a href='#duvidas'>Dúvidas</a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#seguro-auto">Seguro auto</a>
+      <a href="#outros">Outros seguros</a>
+      <a href="#como">Como funciona</a>
+      <a href="#grupo">Grupo Carrera</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <div class='hdr-r'>
-      <button class='menu-btn' id='menuBtn' aria-expanded='false' aria-controls='nav'>Menu</button>
-      <button class='btn btn-p' data-open-form data-type='auto'>Cotar meu seguro</button>
+    <div class="hdr-r">
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <button class="btn btn-p" data-open-form data-type="auto">Cotar meu seguro</button>
     </div>
   </div>
 </header>
 
-<section class='hero' id='topo'>
-  <div class='wrap hero-grid'>
+<main id="view-site">
+
+<section class="hero" id="topo" data-mw data-num="01" data-label="Abertura">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d01" aria-label="Defesa 01: por que o carro abre a página">01</button>
+    <div class="dtip" role="tooltip" id="d01"><b>Por que o carro abre a página</b><p>Seguro auto é o que mais se busca e é o que o cliente do grupo contrata logo depois de comprar o carro. Começar por ele alinha a página à intenção de quem chega.</p></div>
+  </div>
+  <div class="wrap hero-grid">
     <div>
-      <span class='eyebrow dark'>Seguro auto · 26 anos de mercado</span>
+      <span class="eyebrow dark">Seguro auto · 26 anos de mercado</span>
       <h1>O seguro certo para <span>o seu carro</span></h1>
-      <p class='lead'>A gente pesquisa em várias seguradoras e mostra as opções lado a lado. Um corretor explica o que muda de uma para outra, sem pressa.</p>
-      <div class='hero-act'>
-        <button class='btn btn-p' data-open-form data-type='auto'>Fazer minha cotação</button>
-        <a class='btn btn-g' href='#outros'>Ver outros seguros</a>
+      <p class="lead">A gente pesquisa em várias seguradoras e mostra as opções lado a lado. Um corretor explica o que muda de uma para outra, sem pressa.</p>
+      <div class="hero-act">
+        <button class="btn btn-p" data-open-form data-type="auto">Fazer minha cotação</button>
+        <a class="btn btn-g" href="#outros">Ver outros seguros</a>
       </div>
-      <p class='hero-note'>Cotar é grátis e não te obriga a contratar.</p>
+      <p class="hero-note">Cotar é grátis e não te obriga a contratar.</p>
     </div>
     <div>
-      <img class='hero-img' src='assets/hero-atendimento.png' alt='Corretora entrega as chaves do carro para um cliente na concessionária'>
-      <div class='glass'>
+      <img class="hero-img" src="assets/hero-atendimento.png" alt="Corretora entrega as chaves do carro para um cliente na concessionária">
+      <div class="glass">
         <h2>Do começo ao fim, com a mesma pessoa</h2>
         <p>Você fala com um corretor de verdade da primeira mensagem até a apólice: ele cota, explica, agenda a vistoria e acompanha a emissão.</p>
-        <div class='stats'>
+        <div class="stats">
           <div><b>Várias</b><small>seguradoras na comparação</small></div>
           <div><b>24h</b><small>para receber a cotação</small></div>
           <div><b>26</b><small>anos de mercado</small></div>
@@ -208,185 +282,217 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
   </div>
 </section>
 
-<section class='trust' aria-label='Confiança'>
-  <div class='wrap trust-grid'>
-    <div class='ti'><b>26 anos</b><span>de mercado automotivo</span></div>
-    <div class='ti'><b>Várias seguradoras</b><span>parceiras do grupo</span></div>
-    <div class='ti'><b>4,9 no Google</b><span>avaliação dos clientes</span></div>
+<section class="trust" data-mw data-num="02" data-label="Faixa de confiança" aria-label="Confiança">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d02" aria-label="Defesa 02: por que a prova vem antes do produto">02</button>
+    <div class="dtip" role="tooltip" id="d02"><b>Por que a prova vem antes do produto</b><p>Corretora vende confiança antes de preço. Em três segundos a pessoa precisa saber com quem está falando: 26 anos, seguradoras parceiras e 4,9 no Google.</p></div>
+  </div>
+  <div class="wrap trust-grid">
+    <div class="ti"><b>26 anos</b><span>de mercado automotivo</span></div>
+    <div class="ti"><b>Várias seguradoras</b><span>parceiras do grupo</span></div>
+    <div class="ti"><b>4,9 no Google</b><span>avaliação dos clientes</span></div>
   </div>
 </section>
 
-<section class='sec' id='seguro-auto'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Seguro auto</span>
+<section class="sec" id="seguro-auto" data-mw data-num="03" data-label="Seguro auto">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d03" aria-label="Defesa 03: por que quatro perfis pelo uso">03</button>
+    <div class="dtip" role="tooltip" id="d03"><b>Por que quatro perfis pelo uso</b><p>Carro, picape, van, caminhão, aplicativo, táxi e moto têm cobertura, preço e risco diferentes. Separar por uso faz o visitante se reconhecer e abre caminho para uma página por perfil.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Seguro auto</span>
       <h2>Cada carro tem uma proteção que faz sentido</h2>
       <p>Escolha o perfil que combina com o seu uso e veja o que a apólice cobre. Se ficar em dúvida, o corretor te ajuda na cotação.</p>
     </div>
-    <div class='g2'>
-      <article class='card'>
-        <div class='media'><img src='assets/seguro-passeio.png' alt='Carro comum estacionado na garagem de casa'></div>
-        <div class='card-b'>
+    <div class="g2">
+      <article class="card">
+        <div class="media"><img src="assets/seguro-passeio.png" alt="Carro comum estacionado na garagem de casa"></div>
+        <div class="card-b">
           <h3>Meu carro</h3>
           <p>Para quem usa o carro todo dia, novo ou usado. Cobre colisão, roubo e danos a terceiros.</p>
-          <button class='link' data-open-form data-type='auto'>Cotar meu carro →</button>
+          <button class="link" data-open-form data-type="auto">Cotar meu carro →</button>
         </div>
       </article>
-      <article class='card'>
-        <div class='media'><img src='assets/seguro-utilitarios.png' alt='Picape carregada em um pátio de materiais de construção'></div>
-        <div class='card-b'>
+      <article class="card">
+        <div class="media"><img src="assets/seguro-utilitarios.png" alt="Picape carregada em um pátio de materiais de construção"></div>
+        <div class="card-b">
           <h3>Picape, van e caminhão</h3>
           <p>Para quem trabalha com o carro. Cobertura pensada para uso comercial e para a carga que você leva.</p>
-          <button class='link' data-open-form data-type='van'>Cotar meu veículo →</button>
+          <button class="link" data-open-form data-type="van">Cotar meu veículo →</button>
         </div>
       </article>
-      <article class='card'>
-        <div class='media'><img src='assets/seguro-aplicativo.png' alt='Motorista de aplicativo com o celular no painel do carro ao anoitecer'></div>
-        <div class='card-b'>
+      <article class="card">
+        <div class="media"><img src="assets/seguro-aplicativo.png" alt="Motorista de aplicativo com o celular no painel do carro ao anoitecer"></div>
+        <div class="card-b">
           <h3>Aplicativo e táxi</h3>
           <p>Para quem roda por aplicativo ou transporta passageiros. Cobertura feita para a rotina de rua.</p>
-          <button class='link' data-open-form data-type='app'>Cotar aplicativo ou táxi →</button>
+          <button class="link" data-open-form data-type="app">Cotar aplicativo ou táxi →</button>
         </div>
       </article>
-      <article class='card'>
-        <div class='media icon'>
-          <svg width='96' height='96' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' aria-hidden='true'><circle cx='5.5' cy='17.5' r='3.5'/><circle cx='18.5' cy='17.5' r='3.5'/><path d='M5.5 17.5h6l3-8h3.5l1.5 8'/><path d='M9 9.5h5'/></svg>
+      <article class="card">
+        <div class="media icon">
+          <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M5.5 17.5h6l3-8h3.5l1.5 8"/><path d="M9 9.5h5"/></svg>
         </div>
-        <div class='card-b'>
+        <div class="card-b">
           <h3>Moto</h3>
           <p>Para quem anda de moto todo dia. Cobre colisão, roubo e danos a terceiros.</p>
-          <button class='link' data-open-form data-type='moto'>Cotar minha moto →</button>
+          <button class="link" data-open-form data-type="moto">Cotar minha moto →</button>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section class='sec alt' id='outros'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Outros seguros</span>
+<section class="sec alt" id="outros" data-mw data-num="04" data-label="Outros seguros">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d04" aria-label="Defesa 04: por que os seguros ficaram em três grupos">04</button>
+    <div class="dtip" role="tooltip" id="d04"><b>Por que os seguros ficaram em três grupos</b><p>O portfólio inteiro continua na página, organizado por contexto: veículos, pessoas e família, empresarial. O visitante escolhe pelo que precisa, e o auto deixa de competir de igual para igual com odonto.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Outros seguros</span>
       <h2>Muito além do seguro auto</h2>
       <p>Segurança para você, sua família e sua empresa. Escolha pela lista ou fale com um corretor.</p>
     </div>
-    <div class='groups'>
+    <div class="groups">
       <div>
-        <p class='glabel'>Veículos</p>
-        <button class='pitem' data-open-form data-type='auto'>Carro <span>→</span></button>
-        <button class='pitem' data-open-form data-type='moto'>Moto <span>→</span></button>
-        <button class='pitem' data-open-form data-type='app'>Aplicativo e táxi <span>→</span></button>
-        <button class='pitem' data-open-form data-type='van'>Van e picape <span>→</span></button>
-        <button class='pitem' data-open-form data-type='van'>Caminhão e carga <span>→</span></button>
+        <p class="glabel">Veículos</p>
+        <button class="pitem" data-open-form data-type="auto">Carro <span>→</span></button>
+        <button class="pitem" data-open-form data-type="moto">Moto <span>→</span></button>
+        <button class="pitem" data-open-form data-type="app">Aplicativo e táxi <span>→</span></button>
+        <button class="pitem" data-open-form data-type="van">Van e picape <span>→</span></button>
+        <button class="pitem" data-open-form data-type="van">Caminhão e carga <span>→</span></button>
       </div>
       <div>
-        <p class='glabel'>Pessoas e família</p>
-        <button class='pitem' data-open-form data-type='casa'>Casa e apartamento <span>→</span></button>
-        <button class='pitem' data-open-form data-type='odont'>Odontológico <span>→</span></button>
-        <button class='pitem' data-open-form data-type='pet'>Meu pet <span>→</span></button>
+        <p class="glabel">Pessoas e família</p>
+        <button class="pitem" data-open-form data-type="casa">Casa e apartamento <span>→</span></button>
+        <button class="pitem" data-open-form data-type="odont">Odontológico <span>→</span></button>
+        <button class="pitem" data-open-form data-type="pet">Meu pet <span>→</span></button>
       </div>
       <div>
-        <p class='glabel'>Empresarial e patrimonial</p>
-        <button class='pitem' data-open-form data-type='empresa'>Seguro para a empresa <span>→</span></button>
-        <button class='pitem' data-open-form data-type='frotas'>Frotas <span>→</span></button>
-        <button class='pitem' data-open-form data-type='viagem'>Viagem <span>→</span></button>
-        <button class='pitem' data-open-form data-type='eventos'>Eventos <span>→</span></button>
-        <button class='pitem' data-open-form data-type='equip'>Equipamentos eletrônicos <span>→</span></button>
-        <button class='pitem' data-open-form data-type='aluguel'>Garantia de aluguel <span>→</span></button>
+        <p class="glabel">Empresarial e patrimonial</p>
+        <button class="pitem" data-open-form data-type="empresa">Seguro para a empresa <span>→</span></button>
+        <button class="pitem" data-open-form data-type="frotas">Frotas <span>→</span></button>
+        <button class="pitem" data-open-form data-type="viagem">Viagem <span>→</span></button>
+        <button class="pitem" data-open-form data-type="eventos">Eventos <span>→</span></button>
+        <button class="pitem" data-open-form data-type="equip">Equipamentos eletrônicos <span>→</span></button>
+        <button class="pitem" data-open-form data-type="aluguel">Garantia de aluguel <span>→</span></button>
       </div>
     </div>
   </div>
 </section>
 
-<section class='sec' id='como'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Como funciona</span>
+<section class="sec" id="como" data-mw data-num="05" data-label="Como funciona">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d05" aria-label="Defesa 05: por que mostramos o processo">05</button>
+    <div class="dtip" role="tooltip" id="d05"><b>Por que mostramos o processo</b><p>O maior medo de quem cota é não saber o que acontece depois. Quatro etapas curtas reduzem a dúvida e o abandono antes do formulário.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Como funciona</span>
       <h2>Do primeiro contato à apólice, em quatro passos</h2>
       <p>Você não precisa repetir informação nem entender de seguro. Basta contar o que tem.</p>
     </div>
-    <div class='steps'>
-      <div class='step'><div class='n'>01</div><h3>Você conta o que precisa</h3><p>Você diz por onde quer conversar e qual tipo de seguro precisa. Um corretor acompanha você em todo o processo.</p></div>
-      <div class='step'><div class='n'>02</div><h3>A gente pergunta o essencial</h3><p>Olhamos o seu perfil e o veículo para chegar à melhor cotação.</p></div>
-      <div class='step'><div class='n'>03</div><h3>Você recebe as opções lado a lado</h3><p>Cobertura e preço de cada seguradora, na mesma tela, para comparar com calma.</p></div>
-      <div class='step'><div class='n'>04</div><h3>Você escolhe e a gente emite</h3><p>A equipe acompanha a emissão e fica por perto até você estar seguro.</p></div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Você conta o que precisa</h3><p>Você diz por onde quer conversar e qual tipo de seguro precisa. Um corretor acompanha você em todo o processo.</p></div>
+      <div class="step"><div class="n">02</div><h3>A gente pergunta o essencial</h3><p>Olhamos o seu perfil e o veículo para chegar à melhor cotação.</p></div>
+      <div class="step"><div class="n">03</div><h3>Você recebe as opções lado a lado</h3><p>Cobertura e preço de cada seguradora, na mesma tela, para comparar com calma.</p></div>
+      <div class="step"><div class="n">04</div><h3>Você escolhe e a gente emite</h3><p>A equipe acompanha a emissão e fica por perto até você estar seguro.</p></div>
     </div>
   </div>
 </section>
 
-<section class='sec alt'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Diferenciais</span>
+<section class="sec alt" data-mw data-num="06" data-label="Diferenciais">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d06" aria-label="Defesa 06: por que trocamos adjetivo por fato">06</button>
+    <div class="dtip" role="tooltip" id="d06"><b>Por que trocamos adjetivo por fato</b><p>Cada diferencial aparece com um número ou um prazo. “Atendimento humanizado” não se verifica; “cotação em até 24 horas” sim.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Diferenciais</span>
       <h2>O que muda no atendimento</h2>
       <p>Compromissos que você pode conferir antes de contratar.</p>
     </div>
-    <div class='g2'>
-      <div class='plain'><h3>Cotação em até 24 horas</h3><p>Você recebe as opções das seguradoras parceiras lado a lado, no mesmo dia útil.</p></div>
-      <div class='plain'><h3>Emissão acompanhada</h3><p>A apólice sai sem você precisar repetir dados nem caçar documento.</p></div>
-      <div class='plain'><h3>Três canais de atendimento</h3><p>WhatsApp, telefone e e-mail, com a mesma equipe.</p></div>
-      <div class='plain'><h3>Corretores especialistas</h3><p>Time técnico em seguro auto e em ramos elementares.</p></div>
+    <div class="g2">
+      <div class="plain"><h3>Cotação em até 24 horas</h3><p>Você recebe as opções das seguradoras parceiras lado a lado, no mesmo dia útil.</p></div>
+      <div class="plain"><h3>Emissão acompanhada</h3><p>A apólice sai sem você precisar repetir dados nem caçar documento.</p></div>
+      <div class="plain"><h3>Três canais de atendimento</h3><p>WhatsApp, telefone e e-mail, com a mesma equipe.</p></div>
+      <div class="plain"><h3>Corretores especialistas</h3><p>Time técnico em seguro auto e em ramos elementares.</p></div>
     </div>
   </div>
 </section>
 
-<section class='sec'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Prova social</span>
+<section class="sec" data-mw data-num="07" data-label="Prova social">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d07" aria-label="Defesa 07: por que depoimento identificado">07</button>
+    <div class="dtip" role="tooltip" id="d07"><b>Por que depoimento identificado</b><p>Nota isolada não convence. Depoimento com iniciais, tempo de casa e um detalhe concreto do atendimento vale mais que cinco estrelas sem contexto.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Prova social</span>
       <h2>Quem contratou, recomenda</h2>
     </div>
-    <div class='rate'>
+    <div class="rate">
       <b>4,9</b>
       <div>
-        <div class='stars' aria-label='5 estrelas'>★★★★★</div>
-        <div style='color:var(--mut)'>no Google · mais de 700 avaliações</div>
+        <div class="stars" aria-label="5 estrelas">★★★★★</div>
+        <div style="color:var(--mut)">no Google · mais de 700 avaliações</div>
       </div>
     </div>
-    <div class='g3'>
-      <div class='plain'>
-        <div class='stars'>★★★★★</div>
+    <div class="g3">
+      <div class="plain">
+        <div class="stars">★★★★★</div>
         <p>Consegui a cotação no dia seguinte à primeira conversa. O corretor comparou três opções e explicou o que realmente mudava entre elas.</p>
-        <div class='who'><div class='av'>RM</div><div><b>Ricardo M.</b><small>Cliente Carrera Seguros · há 11 meses</small></div></div>
+        <div class="who"><div class="av">RM</div><div><b>Ricardo M.</b><small>Cliente Carrera Seguros · há 11 meses</small></div></div>
       </div>
-      <div class='plain'>
-        <div class='stars'>★★★★★</div>
+      <div class="plain">
+        <div class="stars">★★★★★</div>
         <p>O que me convenceu foi o atendimento por WhatsApp. Mandei as fotos, resolveram a vistoria e a apólice saiu no mesmo dia.</p>
-        <div class='who'><div class='av'>AS</div><div><b>Amanda S.</b><small>há 9 meses</small></div></div>
+        <div class="who"><div class="av">AS</div><div><b>Amanda S.</b><small>há 9 meses</small></div></div>
       </div>
-      <div class='plain'>
-        <div class='stars'>★★★★★</div>
+      <div class="plain">
+        <div class="stars">★★★★★</div>
         <p>Troquei de seguradora porque aqui alguém atende o telefone. Já precisei de sinistro e o suporte foi imediato.</p>
-        <div class='who'><div class='av'>FL</div><div><b>Fernando L.</b><small>há 13 meses</small></div></div>
+        <div class="who"><div class="av">FL</div><div><b>Fernando L.</b><small>há 13 meses</small></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class='sec alt' id='grupo'>
-  <div class='wrap'>
-    <div class='gblock'>
+<section class="sec alt" id="grupo" data-mw data-num="08" data-label="Grupo Carrera">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d08" aria-label="Defesa 08: por que o grupo aparece por último">08</button>
+    <div class="dtip" role="tooltip" id="d08"><b>Por que o grupo aparece por último</b><p>A vantagem de comprar no Grupo Carrera vale como fechamento: primeiro o visitante entende o produto e a prova, depois descobre que existe um caminho prioritário dentro do grupo.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="gblock">
       <div>
-        <span class='eyebrow dark'>Vantagem do Grupo Carrera</span>
+        <span class="eyebrow dark">Vantagem do Grupo Carrera</span>
         <h2>Você já compra o carro. Proteja com quem está ao lado.</h2>
         <p>Quem compra em uma concessionária do grupo ou blinda na BLC tem um caminho prioritário para o seguro. Uma equipe só, do chassi à apólice.</p>
-        <img src='assets/frota-empresas.png' alt='Fila de vans brancas estacionadas em frente a um galpão'>
+        <img src="assets/frota-empresas.png" alt="Fila de vans brancas estacionadas em frente a um galpão">
       </div>
-      <div class='glines'>
-        <div class='gline'><b>Concessionárias</b><span>Seguro no ato da compra</span></div>
-        <div class='gline'><b>BLC Blindados</b><span>Apólice para veículo blindado</span></div>
-        <div class='gline'><b>Carrera Empresas</b><span>Frota e patrimônio CNPJ</span></div>
+      <div class="glines">
+        <div class="gline"><b>Concessionárias</b><span>Seguro no ato da compra</span></div>
+        <div class="gline"><b>BLC Blindados</b><span>Apólice para veículo blindado</span></div>
+        <div class="gline"><b>Carrera Empresas</b><span>Frota e patrimônio CNPJ</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class='sec' id='duvidas'>
-  <div class='wrap'>
-    <div class='head'>
-      <span class='eyebrow'>Dúvidas</span>
+<section class="sec" id="duvidas" data-mw data-num="09" data-label="Dúvidas">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d09" aria-label="Defesa 09: por que o FAQ não é enfeite">09</button>
+    <div class="dtip" role="tooltip" id="d09"><b>Por que o FAQ não é enfeite</b><p>Cada pergunta responde uma objeção real que aparece antes da cotação. E, como o texto é estruturado, é o trecho que o Google e as IAs citam quando alguém pergunta sobre prazo ou sinistro.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Dúvidas</span>
       <h2>Tire suas dúvidas</h2>
     </div>
-    <div style='max-width:720px'>
+    <div style="max-width:720px">
       <details open><summary>Quanto tempo leva para receber a cotação?</summary><p>Em até um dia útil. Você recebe as opções das seguradoras parceiras lado a lado.</p></details>
       <details><summary>Preciso informar CPF no primeiro contato?</summary><p>Não. No começo a gente só precisa do seu nome, WhatsApp e o tipo de seguro. CPF e data de nascimento entram depois, já com o corretor.</p></details>
       <details><summary>Vocês trabalham com veículos blindados?</summary><p>Sim. A BLC Blindados integra o Grupo Carrera e a apólice é desenhada para o veículo blindado.</p></details>
@@ -397,86 +503,294 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
   </div>
 </section>
 
-<section class='sec alt'>
-  <div class='wrap'>
-    <div class='cta'>
+<section class="sec alt" data-mw data-num="10" data-label="Chamada final">
+  <div class="mw">
+    <button class="mbtn" aria-expanded="false" aria-describedby="d10" aria-label="Defesa 10: por que um único caminho de conversão">10</button>
+    <div class="dtip" role="tooltip" id="d10"><b>Por que um único caminho de conversão</b><p>Todo botão leva ao mesmo formulário, já com o tipo de seguro preenchido. A pessoa não escolhe entre caminhos diferentes para pedir cotação.</p></div>
+  </div>
+  <div class="wrap">
+    <div class="cta">
       <h2>Vamos cotar o seu seguro?</h2>
       <p>Escolha o tipo de seguro e diga como prefere ser contatado. Quem cuida de você é um corretor.</p>
-      <button class='btn btn-l' data-open-form data-type='auto'>Dê o primeiro passo</button>
+      <button class="btn btn-l" data-open-form data-type="auto">Dê o primeiro passo</button>
       <small>Carrera Seguros · 26 anos no mercado automotivo</small>
     </div>
   </div>
 </section>
 
-<footer class='foot'>
-  <div class='wrap'>
-    <div class='fgrid'>
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid">
       <div>
-        <a class='foot-logo' href='#topo' aria-label='Carrera Seguros'><img src='assets/LOGO-CARRERA-SEGUROS-Monocromatico-Branco.png' alt='Carrera Seguros'></a>
-        <p style='margin-top:16px'>Corretora de seguros do Grupo Carrera. Especialistas em seguro automotivo e ramos elementares há 26 anos.</p>
+        <a class="foot-logo" href="#topo" aria-label="Carrera Seguros"><img src="assets/LOGO-CARRERA-SEGUROS-Monocromatico-Branco.png" alt="Carrera Seguros"></a>
+        <p style="margin-top:16px">Corretora de seguros do Grupo Carrera. Especialistas em seguro automotivo e ramos elementares há 26 anos.</p>
       </div>
-      <div><h4>Seguros</h4><ul><li><a href='#seguro-auto'>Seguro auto</a></li><li><a href='#outros'>Van e picape</a></li><li><a href='#outros'>Casa e apartamento</a></li><li><a href='#outros'>Odontológico</a></li></ul></div>
-      <div><h4>Institucional</h4><ul><li><a href='#grupo'>Grupo Carrera</a></li><li><a href='#'>Quem somos</a></li><li><a href='#'>Política de privacidade</a></li></ul></div>
-      <div><h4>Atendimento</h4><ul><li><a href='#'>WhatsApp</a></li><li><a href='#'>Telefone</a></li><li><a href='#'>E-mail</a></li><li><a href='#duvidas'>Fale conosco</a></li></ul></div>
+      <div><h4>Seguros</h4><ul><li><a href="#seguro-auto">Seguro auto</a></li><li><a href="#outros">Van e picape</a></li><li><a href="#outros">Casa e apartamento</a></li><li><a href="#outros">Odontológico</a></li></ul></div>
+      <div><h4>Institucional</h4><ul><li><a href="#grupo">Grupo Carrera</a></li><li><a href="#">Quem somos</a></li><li><a href="#">Política de privacidade</a></li></ul></div>
+      <div><h4>Atendimento</h4><ul><li><a href="#">WhatsApp</a></li><li><a href="#">Telefone</a></li><li><a href="#">E-mail</a></li><li><a href="#duvidas">Fale conosco</a></li></ul></div>
     </div>
-    <div class='legal'>Carrera Seguros · Corretora de seguros do Grupo Carrera · CNPJ 04.013.034/0001-71 · © 2026 Carrera Seguros. Todos os direitos reservados.</div>
+    <div class="legal">Carrera Seguros · Corretora de seguros do Grupo Carrera · CNPJ 04.013.034/0001-71 · © 2026 Carrera Seguros. Todos os direitos reservados.</div>
   </div>
 </footer>
 
-<div class='lb' id='lightbox' role='presentation'>
-  <div class='lb-card' role='dialog' aria-modal='true' aria-labelledby='lbTitle'>
-    <button class='lb-close' id='lbClose' aria-label='Fechar'>✕</button>
-    <div id='lbForm'>
-      <h2 id='lbTitle'>Fazer minha cotação</h2>
-      <p class='lb-sub'>Respondemos em horário comercial, de segunda a sexta.</p>
-      <form id='quoteForm' novalidate>
-        <div class='field'>
-          <label for='fType'>Tipo de seguro</label>
-          <select id='fType' required>
-            <option value=''>Escolha o tipo de seguro</option>
-            <optgroup label='Veículos'>
-              <option value='auto'>Carro</option>
-              <option value='moto'>Moto</option>
-              <option value='app'>Aplicativo e táxi</option>
-              <option value='van'>Van, picape e caminhão</option>
+</main>
+
+<!-- VISÃO DE DIAGNÓSTICO -->
+<main id="view-diag">
+  <section class="dx-head">
+    <div class="wrap">
+      <span class="eyebrow">Diagnóstico · leitura de 19 de novembro de 2026</span>
+      <h1>O que encontramos no site atual</h1>
+      <p>Uma leitura feita em 04/11 e conferida em 19/11/2026. Nada aqui é opinião de gosto: são fatos que podem ser verificados no código e no comportamento do site.</p>
+      <div class="kpis">
+        <div class="kpi"><b>15</b><span>achados técnicos</span><small>contagem total da leitura</small></div>
+        <div class="kpi crit"><b>5</b><span>pontos críticos</span><small>afetam segurança ou busca</small></div>
+        <div class="kpi ok"><b>1</b><span>corrigido desde 04/11</span><small>certificado renovado</small></div>
+        <div class="kpi"><b>14</b><span>seguem abertos</span><small>com correção mapeada</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="fx">
+        <div class="card"><div>
+          <span class="tagline t-crit">Crítico</span>
+          <h3>O site já ficou fora do ar uma vez</h3>
+          <p>Em 12 de novembro o certificado de segurança venceu de madrugada e o site ficou cerca de 15 horas fora do ar. O certificado novo já está instalado, mas vence de novo em 10 de fevereiro de 2027. Sem renovação automática e sem alerta antes do vencimento, o mesmo problema volta na mesma data.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-crit">Crítico</span>
+          <h3>O site fala mais de política do que de seguro</h3>
+          <p>A política de privacidade está escrita dentro do código de todas as páginas. Na home, são 6.029 palavras de política em um total de 6.534. Para quem lê a página como um buscador lê, o site é praticamente um texto sobre proteção de dados, e o seguro fica com menos de 10% do conteúdo.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-crit">Crítico</span>
+          <h3>Todas as páginas se apresentam do mesmo jeito</h3>
+          <p>O nome da página, aquele que aparece na aba do navegador e no resultado do Google, é “Carrera Seguros” em todas elas, e nenhuma tem um resumo próprio. A home não tem título principal, e as páginas de produto usam uma palavra só, como “Passeio” e “Vida”. Para o buscador, são páginas parecidas que não dizem o que vendem.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-warn">Atenção</span>
+          <h3>Falta conteúdo para explicar o produto</h3>
+          <p>A página do Seguro Auto tem 206 palavras. A de Vida tem 358. Não há informação suficiente sobre preço, cobertura, franquia ou sinistro para que o Google responda uma dúvida, e muito menos para que uma IA cite a Carrera como fonte.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-warn">Atenção</span>
+          <h3>Algumas informações não conferem</h3>
+          <p>O site diz “mais de 20 anos” quando a empresa tem 26. O rodapé ainda mostra copyright de 2021. A lista de marcas parceiras inclui uma que não faz mais parte do portfólio. O CNPJ aparece escrito fora do formato oficial. E há erros de digitação repetidos, como “seguimento automotivo” e “Horario”. Em assunto de seguro, esse tipo de detalhe pesa contra.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-crit">Crítico</span>
+          <h3>Existem atalhos quebrados</h3>
+          <p>O botão “Saiba mais” da home levava para um ambiente de testes, fora do site oficial. O mapa do site não existe, então o buscador precisa adivinhar a estrutura. O arquivo que as IAs consultam também não existe. A ficha da empresa que o Google lê está com um tipo que não é reconhecido. E o endereço com www e sem www aparecem como dois sites diferentes.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-warn">Atenção</span>
+          <h3>A marca não era encontrada pelo próprio nome</h3>
+          <p>Em teste feito em 04/11, buscar “Carrera Seguros corretora site” no Google não trazia o site entre os resultados. Quem já conhece a marca e procura por ela não encontrava.</p>
+        </div></div>
+        <div class="card"><div>
+          <span class="tagline t-warn">Atenção</span>
+          <h3>A experiência não ajuda a decidir</h3>
+          <p>Os 16 seguros aparecem todos no mesmo nível, sem indicação de por onde começar. Quem acabou de comprar um carro no grupo não vê o seguro auto como caminho natural. E o formulário do Seguro Auto pedia 9 campos, incluindo CPF e data de nascimento, já no primeiro contato, o que afasta quem ainda está só comparando.</p>
+        </div></div>
+      </div>
+
+      <div class="closing">
+        <h3>O que isso significa na prática</h3>
+        <ul>
+          <li>O site tem estrutura para vender, mas hoje não se apresenta como uma corretora de seguro.</li>
+          <li>Nenhum desses pontos é questão de gosto visual. Todos são corrigíveis.</li>
+          <li>A nova estrutura resolve por ordem e por prova de confiança, não por estética.</li>
+        </ul>
+        <button class="btn btn-p" id="backSite">Ver o novo site</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- BARRA DO PROTÓTIPO -->
+<div class="dock" role="region" aria-label="Controles do protótipo">
+  <span class="lbl lbl-defs">Modo protótipo</span>
+  <button class="switch" id="toggleDefs" role="switch" aria-checked="true" aria-label="Mostrar marcadores de defesa"></button>
+  <span class="hint">Passe o mouse nos números</span>
+  <button class="dock-btn" id="dockDefs">As 10 defesas</button>
+  <button class="dock-btn" id="dockDiag">Diagnóstico</button>
+</div>
+
+<!-- PAINEL DE DEFESAS -->
+<aside class="drawer" id="drawer" aria-label="As 10 defesas">
+  <div class="drawer-head">
+    <h2>As 10 defesas</h2>
+    <button class="drawer-x" id="drawerClose" aria-label="Fechar painel">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<div class="lb" id="lightbox" role="presentation">
+  <div class="lb-card" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <button class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
+    <div id="lbForm">
+      <h2 id="lbTitle">Fazer minha cotação</h2>
+      <p class="lb-sub">Respondemos em horário comercial, de segunda a sexta.</p>
+      <form id="quoteForm" novalidate>
+        <div class="field">
+          <label for="fType">Tipo de seguro</label>
+          <select id="fType" required>
+            <option value="">Escolha o tipo de seguro</option>
+            <optgroup label="Veículos">
+              <option value="auto">Carro</option>
+              <option value="moto">Moto</option>
+              <option value="app">Aplicativo e táxi</option>
+              <option value="van">Van, picape e caminhão</option>
             </optgroup>
-            <optgroup label='Pessoas e família'>
-              <option value='casa'>Casa e apartamento</option>
-              <option value='odont'>Odontológico</option>
-              <option value='pet'>Meu pet</option>
+            <optgroup label="Pessoas e família">
+              <option value="casa">Casa e apartamento</option>
+              <option value="odont">Odontológico</option>
+              <option value="pet">Meu pet</option>
             </optgroup>
-            <optgroup label='Empresarial'>
-              <option value='empresa'>Seguro para a empresa</option>
-              <option value='frotas'>Frotas</option>
-              <option value='viagem'>Viagem</option>
-              <option value='eventos'>Eventos</option>
-              <option value='equip'>Equipamentos eletrônicos</option>
-              <option value='aluguel'>Garantia de aluguel</option>
+            <optgroup label="Empresarial">
+              <option value="empresa">Seguro para a empresa</option>
+              <option value="frotas">Frotas</option>
+              <option value="viagem">Viagem</option>
+              <option value="eventos">Eventos</option>
+              <option value="equip">Equipamentos eletrônicos</option>
+              <option value="aluguel">Garantia de aluguel</option>
             </optgroup>
-            <option value='nao-sei'>Ainda não sei, quero ajuda</option>
+            <option value="nao-sei">Ainda não sei, quero ajuda</option>
           </select>
-          <div class='help'>O tipo que mais se parece com o que você precisa. Se ficar em dúvida, escolha a última opção e o corretor te ajuda.</div>
+          <div class="help">O tipo que mais se parece com o que você precisa. Se ficar em dúvida, escolha a última opção e o corretor te ajuda.</div>
         </div>
-        <div class='row2'>
-          <div class='field'><label for='fName'>Nome</label><input id='fName' type='text' required autocomplete='name' placeholder='Seu nome completo'></div>
-          <div class='field'><label for='fPhone'>WhatsApp</label><input id='fPhone' type='tel' required autocomplete='tel' placeholder='(11) 99999-9999'><div class='help'>É por aqui que o corretor fala com você.</div></div>
+        <div class="row2">
+          <div class="field"><label for="fName">Nome</label><input id="fName" type="text" required autocomplete="name" placeholder="Seu nome completo"></div>
+          <div class="field"><label for="fPhone">WhatsApp</label><input id="fPhone" type="tel" required autocomplete="tel" placeholder="(11) 99999-9999"><div class="help">É por aqui que o corretor fala com você.</div></div>
         </div>
-        <div class='field'><label for='fMail'>E-mail (opcional)</label><input id='fMail' type='email' autocomplete='email' placeholder='voce@exemplo.com.br'></div>
-        <label class='check'><input type='checkbox' id='fPrivacy' required><span>Ao enviar, você concorda que a Carrera Seguros use estes dados para responder a este pedido.</span></label>
-        <button type='submit' class='btn btn-p full'>Escolher meu seguro</button>
+        <div class="field"><label for="fMail">E-mail (opcional)</label><input id="fMail" type="email" autocomplete="email" placeholder="voce@exemplo.com.br"></div>
+        <label class="check"><input type="checkbox" id="fPrivacy" required><span>Ao enviar, você concorda que a Carrera Seguros use estes dados para responder a este pedido.</span></label>
+        <button type="submit" class="btn btn-p full">Escolher meu seguro</button>
       </form>
     </div>
-    <div id='lbDone' class='done' hidden>
+    <div id="lbDone" class="done" hidden>
       <h3>Recebemos seu pedido de cotação.</h3>
       <p>Em breve um corretor entra em contato com você.</p>
-      <button class='btn btn-p' id='lbDoneClose'>Fechar</button>
-      <p class='note'>Protótipo de demonstração: nenhum dado foi enviado.</p>
+      <button class="btn btn-p" id="lbDoneClose">Fechar</button>
+      <p class="note">Protótipo de demonstração: nenhum dado foi enviado.</p>
     </div>
   </div>
 </div>
 
 <script>
 (function(){
+  var isTouch=window.matchMedia('(hover: none)').matches;
+
+  /* ---- visões: site e diagnóstico ---- */
+  var siteView=document.getElementById('view-site');
+  var diagView=document.getElementById('view-diag');
+  var dockDiag=document.getElementById('dockDiag');
+  var current='site';
+
+  function showView(name){
+    if(name===current) return;
+    current=name;
+    var isDiag=(name==='diag');
+    siteView.style.display=isDiag?'none':'';
+    diagView.classList.toggle('active',isDiag);
+    document.body.classList.toggle('diag-on',isDiag);
+    dockDiag.textContent=isDiag?'Ver o site':'Diagnóstico';
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  dockDiag.addEventListener('click',function(){ showView(current==='diag'?'site':'diag'); });
+  document.getElementById('backSite').addEventListener('click',function(){ showView('site'); });
+
+  /* ---- pinos de defesa ---- */
+  var mws=document.querySelectorAll('[data-mw]');
+  function closeAll(except){
+    mws.forEach(function(w){
+      if(w===except) return;
+      w.classList.remove('open');
+      var b=w.querySelector('.mbtn');
+      if(b) b.setAttribute('aria-expanded','false');
+    });
+  }
+  mws.forEach(function(w){
+    var b=w.querySelector('.mbtn');
+    w.addEventListener('mouseenter',function(){
+      if(isTouch) return;
+      closeAll(w);
+      w.classList.add('open');
+      b.setAttribute('aria-expanded','true');
+    });
+    w.addEventListener('mouseleave',function(){
+      if(isTouch) return;
+      w.classList.remove('open');
+      b.setAttribute('aria-expanded','false');
+    });
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      var wasOpen=w.classList.contains('open');
+      closeAll();
+      if(!wasOpen){
+        w.classList.add('open');
+        b.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- monta a lista do painel a partir dos pinos ---- */
+  var drawerBody=document.getElementById('drawerBody');
+  mws.forEach(function(w){
+    var num=w.getAttribute('data-num')||'';
+    var lbl=w.getAttribute('data-label')||'';
+    var tb=w.querySelector('.dtip b');
+    var tp=w.querySelector('.dtip p');
+    var item=document.createElement('div');
+    item.className='ditem';
+    var head=document.createElement('div');
+    var span=document.createElement('span');
+    span.className='num';
+    span.textContent=num;
+    var lab=document.createElement('span');
+    lab.className='lbl';
+    lab.textContent=lbl;
+    head.appendChild(span);
+    head.appendChild(lab);
+    item.appendChild(head);
+    var p=document.createElement('p');
+    var strong=document.createElement('strong');
+    strong.textContent=(tb?tb.textContent:'')+'. ';
+    p.appendChild(strong);
+    p.appendChild(document.createTextNode(tp?tp.textContent:''));
+    item.appendChild(p);
+    drawerBody.appendChild(item);
+  });
+
+  /* ---- painel lateral ---- */
+  var drawer=document.getElementById('drawer');
+  document.getElementById('dockDefs').addEventListener('click',function(){
+    drawer.classList.add('open');
+  });
+  document.getElementById('drawerClose').addEventListener('click',function(){
+    drawer.classList.remove('open');
+  });
+
+  /* ---- chave do modo protótipo ---- */
+  var sw=document.getElementById('toggleDefs');
+  sw.addEventListener('click',function(){
+    var on=sw.getAttribute('aria-checked')!=='true';
+    sw.setAttribute('aria-checked',on?'true':'false');
+    document.body.classList.toggle('defs-off',!on);
+    if(!on) closeAll();
+  });
+
+  /* ---- fecha ao clicar fora / Esc ---- */
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('[data-mw]')) closeAll();
+    if(drawer.classList.contains('open') && !e.target.closest('#drawer') && !e.target.closest('#dockDefs')){
+      drawer.classList.remove('open');
+    }
+  });
+
+  /* ---- formulário ---- */
   var lb=document.getElementById('lightbox');
   var form=document.getElementById('quoteForm');
   var fType=document.getElementById('fType');
@@ -520,6 +834,7 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
     lbDone.hidden=false;
   });
 
+  /* ---- menu mobile ---- */
   var menuBtn=document.getElementById('menuBtn');
   var nav=document.getElementById('nav');
   menuBtn.addEventListener('click',function(){
@@ -531,7 +846,11 @@ details p{margin:0 0 18px;color:var(--ink2);font-size:15px}
   });
 
   document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){ if(lb.classList.contains('open')) closeForm(); }
+    if(e.key==='Escape'){
+      if(lb.classList.contains('open')) closeForm();
+      drawer.classList.remove('open');
+      closeAll();
+    }
   });
 })();
 </script>
